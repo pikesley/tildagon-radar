@@ -1,0 +1,5 @@
+{
+    "name": "Radar",
+    "path": "apps.radar.app",
+    "callable": "Radar"
+  }

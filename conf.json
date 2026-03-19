@@ -1,0 +1,17 @@
+{
+  "background-opacity": 0.05,
+  "dot-fade-rate": 0.01,
+  "hue-increment": 0.001,
+  "led": {
+    "brightness": 0.5,
+    "surface": "unified"
+  },
+  "rotation": {
+    "direction": "clockwise",
+    "rate": 5
+  },
+  "scanner": {
+    "length": 120,
+    "width": 4
+  }
+}

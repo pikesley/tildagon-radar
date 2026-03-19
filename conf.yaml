@@ -1,0 +1,12 @@
+background-opacity: 0.05
+hue-increment: 0.001
+dot-fade-rate: 0.01
+rotation:
+  rate: 5
+  direction: clockwise
+scanner:
+  width: 4
+  length: 120
+led:
+  brightness: 0.5
+  surface: unified
