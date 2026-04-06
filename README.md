@@ -1,3 +1,3 @@
 # Radar
 
-* run `python scripts/replace_radar.py`
+A radar-scanner thing
